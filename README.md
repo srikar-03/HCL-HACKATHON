@@ -1,3 +1,3 @@
 # HCL-HACKATHON
 
-This is our firts hackathon experience.
+This is our first hackathon experience.
